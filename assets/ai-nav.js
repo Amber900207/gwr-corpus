@@ -1,0 +1,1 @@
+(()=>{const link=document.getElementById('ai-use-link');if(!link)return;function sync(){const zh=document.documentElement.lang==='zh-Hant';link.textContent=zh?'AI使用聲明':'AI Use';link.href='ai-use.html'+(zh?'?lang=zh':'')}sync();new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();
